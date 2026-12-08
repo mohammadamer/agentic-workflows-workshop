@@ -1,7 +1,8 @@
 ---
 name: HN Daily Digest
 on:
-  schedule: daily on weekdays
+  schedule: yearly
+    - cron: '0 0 1 1 *'
   workflow_dispatch:
 
 permissions:

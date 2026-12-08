@@ -1,7 +1,8 @@
 ---
 description: Weekday digest of all open issues and pull requests, grouped by label.
 on:
-  schedule: daily on weekdays
+  schedule: yearly
+    - cron: '0 0 1 1 *'
   workflow_dispatch:
 
 permissions:
